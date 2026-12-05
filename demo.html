@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Konnect Local Fixture</title>
+  <style>
+    :root { color-scheme: dark; font: 16px/1.5 system-ui, sans-serif; background: #101718; color: #eef4ed }
+    main { max-width: 42rem; margin: 4rem auto; padding: 1.5rem }
+    p { color: #b7c8c0 }
+    h1 { font-size: clamp(2rem, 6vw, 3.75rem); line-height: 1.04; letter-spacing: -.05em }
+    section { border: 1px solid #3c5350; border-radius: .65rem; padding: 1.4rem; margin-top: 2rem }
+    label { display: block; font-size: .9rem; margin-bottom: .35rem }
+    input, button { margin: 0 .45rem .45rem 0; padding: .6rem .8rem; font: inherit }
+    button { color: #112725; background: #a8eac5; border: 0; border-radius: .3rem; font-weight: 650 }
+  </style>
+</head>
+<body>
+<main data-konnect-fixture>
+  <p>Konnect Local · Test page</p>
+  <h1>Capture three page checks.</h1>
+  <p>Open the Konnect Local extension and select Capture checks. Read the captured result from the local bridge or the MCP tool.</p>
+  <section aria-label="Sample controls">
+    <label for="project-name">Project name</label>
+    <input id="project-name" placeholder="Sample project">
+    <button id="primary-action" type="button">Preview project</button>
+  </section>
+</main>
+</body>
+</html>
